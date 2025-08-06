@@ -1,0 +1,22 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_ir_equipo"
+        android:layout_width="match_parent"
+        android:layout_height="294dp"
+        android:padding="16dp"
+        android:text="Mostar Gestios de Equipo"
+        app:cornerRadius="12dp"
+
+        app:iconGravity="end" />
+
+</LinearLayout>

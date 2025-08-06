@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "REMOVIDO_POR_SEGURIDAD",
+    "project_id": "REMOVIDO_POR_SEGURIDAD",
+    "storage_bucket": "REMOVIDO_POR_SEGURIDAD"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "REMOVIDO_POR_SEGURIDAD",
+        "android_client_info": {
+          "package_name": "REMOVIDO_POR_SEGURIDAD"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "REMOVIDO_POR_SEGURIDAD"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,2 @@
+5,eq1,cuenca,1980,false
+1,eq1,quito,1999,true

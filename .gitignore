@@ -1,0 +1,24 @@
+# Archivos y carpetas ignorados por Git
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+*/build/
+.DS_Store
+*.log
+*.tmp
+*.rar
+*.zip
+*.tar.gz
+*.apk
+*.keystore
+*.jks
+*.class
+*.swp
+*.swo
+*.bak
+*.orig
+*.lock
+.env
+node_modules/
